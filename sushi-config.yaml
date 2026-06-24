@@ -63,9 +63,10 @@ publisher:
 # http://build.fhir.org/codesystem-guide-parameter-code.html
 # For parameters defined by the FHIR Tools IG see:
 # http://build.fhir.org/ig/FHIR/fhir-tools-ig/branches/master/CodeSystem-ig-parameters.html
-parameters:
-  path-expansion-params: ../../input/resources/expansion-parameters.json
-#  resource-language-policy: all-ig
+# parameters:
+#   path-expansion-params: ../../input/resources/expansion-parameters.json
+#   i18n-default-lang: de
+#   resource-language-policy: all-ig
 #  i18n-default-lang: de-DE
 
 # parameters:
